@@ -1,3 +1,5 @@
+<img src="logo.png" alt="" width="96" align="right">
+
 # ScreenAutoLayout
 
 Addon WoW (Forever 1.60, retail 12.0) qui passe tout seul à la disposition Edit Mode choisie pour l'écran utilisé : une disposition pour le Mac, une pour le Steam Deck, une pour le 34" ultrawide.

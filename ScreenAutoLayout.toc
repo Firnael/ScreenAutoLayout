@@ -5,7 +5,7 @@
 ## Version: 1.0.0
 ## Author: Audron
 ## X-License: MIT
-## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## IconTexture: Interface\AddOns\ScreenAutoLayout\Media\Logo
 ## SavedVariables: ScreenAutoLayoutDB
 
 ScreenAutoLayout.lua
