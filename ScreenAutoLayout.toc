@@ -2,8 +2,9 @@
 ## Title: ScreenAutoLayout
 ## Notes: Switches to the Edit Mode layout chosen for the screen in use (Mac, Steam Deck, ultrawide...).
 ## Notes-frFR: Passe automatiquement à la disposition Edit Mode choisie pour l'écran utilisé (Mac, Steam Deck, ultrawide...).
-## Author: Audren
 ## Version: 1.0.0
+## Author: Audron
+## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
 ## SavedVariables: ScreenAutoLayoutDB
 
