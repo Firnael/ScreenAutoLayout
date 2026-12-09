@@ -25,7 +25,7 @@ Inspiré de [DynamicUI](https://github.com/kwilliams1987/DynamicUI) et [DeviceLa
 Lien symbolique depuis le dossier AddOns :
 
 ```sh
-ln -s ~/git/perso/wow-addons/ScreenAutoLayout "/Applications/World of Warcraft/_forever_/Interface/AddOns/ScreenAutoLayout"
+ln -s ~/git/perso/wow-addons/screen-auto-layout "/Applications/World of Warcraft/_forever_/Interface/AddOns/ScreenAutoLayout"
 ```
 
 ## Licence
